@@ -1,1 +1,1 @@
-# Work-Demo-
+Interactive frontend portfolio hub showcasing 6 UI/AI demos (E-Commerce, SaaS & AI Agent, Portfolio Hub, Restaurant Booking, SaaS Dashboard, Redesign Case Study) with modular JS config, honest static-host disclaimers, and direct Telegram/Email contact.
